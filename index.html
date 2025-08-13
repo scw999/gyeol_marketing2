@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>결하다(Gyeolhada) | 기술 기반 결혼정보 서비스 전략</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            @apply text-3xl md:text-4xl font-bold text-gray-800 mb-4 text-center;
+        }
+        .section-subtitle {
+            @apply text-lg text-gray-500 mb-12 text-center max-w-2xl mx-auto;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+        }
+        .highlight {
+            background: linear-gradient(to top, #fce7f3 60%, transparent 60%);
+        }
+        .kpi-card {
+            @apply bg-gray-50 p-4 rounded-lg text-center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-black text-pink-600">결하다</h1>
+            <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                <a href="#identity" class="hover:text-pink-600 transition-colors">우리는 누구인가</a>
+                <a href="#positioning" class="hover:text-pink-600 transition-colors">시장 포지셔닝</a>
+                <a href="#target" class="hover:text-pink-600 transition-colors">우리의 고객</a>
+                <a href="#solution" class="hover:text-pink-600 transition-colors">우리의 해결책</a>
+                <a href="#message" class="hover:text-pink-600 transition-colors">핵심 메시지</a>
+            </nav>
+            <a href="#cta" class="hidden md:inline-block bg-pink-600 text-white font-bold px-5 py-2 rounded-full hover:bg-pink-700 transition-colors">
+                지금 시작하기
+            </a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#identity" class="block py-2 hover:text-pink-600">우리는 누구인가</a>
+            <a href="#positioning" class="block py-2 hover:text-pink-600">시장 포지셔닝</a>
+            <a href="#target" class="block py-2 hover:text-pink-600">우리의 고객</a>
+            <a href="#solution" class="block py-2 hover:text-pink-600">우리의 해결책</a>
+            <a href="#message" class="block py-2 hover:text-pink-600">핵심 메시지</a>
+            <a href="#cta" class="block bg-pink-600 text-white text-center font-bold mt-2 px-5 py-2 rounded-full hover:bg-pink-700 transition-colors">
+                지금 시작하기
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-20">
+            <h1 class="text-4xl md:text-6xl font-black text-gray-800 leading-tight">
+                결정사의 신뢰, <br class="md:hidden"> <span class="text-pink-600">기술</span>로 더 가볍게
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                수백만 원의 가입비와 부담스러운 오프라인 상담은 이제 그만.
+                '결하다'는 AI 기술과 합리적인 시스템으로 당신의 인연을 찾습니다.
+            </p>
+            <div class="mt-10">
+                <a href="#cta" class="bg-pink-600 text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-pink-700 transition-transform hover:scale-105 inline-block">
+                    내 가치관에 맞는 인연 찾기
+                </a>
+            </div>
+        </section>
+
+        <!-- 1. 우리는 누구인가? (Brand Identity) -->
+        <section id="identity" class="py-20">
+            <h2 class="section-title">우리는 누구인가?</h2>
+            <p class="section-subtitle">우리는 결혼정보회사가 아닌, <span class="font-bold text-pink-600">기술 기반 매칭 플랫폼</span>입니다.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card p-8 text-center">
+                    <i data-lucide="cpu" class="w-16 h-16 mx-auto text-pink-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">기술 주도 (Tech-Driven)</h3>
+                    <p class="text-gray-600">인력의 주관이 아닌, 데이터와 AI 알고리즘이 당신의 숨은 가치관까지 분석하여 최적의 상대를 찾습니다.</p>
+                </div>
+                <div class="card p-8 text-center">
+                    <i data-lucide="smartphone" class="w-16 h-16 mx-auto text-pink-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">모바일 중심 (Mobile-First)</h3>
+                    <p class="text-gray-600">모든 과정은 앱 안에서 완결됩니다. 지점 방문이나 불필요한 통화 없이, 언제 어디서든 간편하게 이용하세요.</p>
+                </div>
+                <div class="card p-8 text-center">
+                    <i data-lucide="shield-check" class="w-16 h-16 mx-auto text-pink-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">합리적 시스템</h3>
+                    <p class="text-gray-600">높은 초기 비용의 부담을 없앴습니다. 투명한 분할 결제 시스템으로, 서비스의 가치를 직접 경험하며 결정할 수 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 시장 포지셔닝 -->
+        <section id="positioning" class="py-20 bg-white rounded-2xl shadow-xl">
+            <h2 class="section-title">독보적인 시장 포지셔닝</h2>
+            <p class="section-subtitle">기존 시장의 장점만 흡수하고, 단점은 기술로 해결했습니다.</p>
+            <div class="card p-8 max-w-4xl mx-auto">
+                <div class="relative h-80 md:h-96 w-full">
+                    <!-- Y-axis -->
+                    <div class="absolute top-0 left-8 h-full w-px bg-gray-300"></div>
+                    <span class="absolute -top-2 left-0 text-sm text-gray-600">가치관/성향</span>
+                    <span class="absolute -bottom-2 left-0 text-sm text-gray-600">스펙/외모</span>
+                    <span class="absolute top-1/2 -left-12 transform -translate-y-1/2 -rotate-90 font-bold text-gray-700">매칭의 깊이</span>
+
+                    <!-- X-axis -->
+                    <div class="absolute bottom-8 left-0 w-full h-px bg-gray-300"></div>
+                    <span class="absolute bottom-0 -left-2 text-sm text-gray-600">오프라인</span>
+                    <span class="absolute bottom-0 -right-2 text-sm text-gray-600">앱/기술</span>
+                    <span class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 font-bold text-gray-700">편의성 및 접근성</span>
+
+                    <!-- Quadrants -->
+                    <div class="absolute bottom-[15%] left-[15%] text-center cursor-pointer p-2 bg-gray-100 rounded-lg" title="전통적 결정사: 불편하고 스펙 중심">
+                        <p class="text-sm font-bold text-gray-700">전통적 결정사</p>
+                    </div>
+                    <div class="absolute bottom-[15%] right-[15%] text-center cursor-pointer p-2 bg-gray-100 rounded-lg" title="일반 데이팅 앱: 편리하지만 피상적">
+                        <p class="text-sm font-bold text-gray-700">일반 데이팅 앱</p>
+                    </div>
+                    <div class="absolute top-[15%] right-[15%] text-center transform scale-110 md:scale-125 cursor-pointer p-3 bg-pink-100 rounded-lg border-2 border-pink-500" title="결하다: 편리하면서도 깊이 있는 매칭">
+                         <div class="w-5 h-5 bg-pink-500 rounded-full mx-auto shadow-lg ring-2 ring-pink-300 animate-pulse"></div>
+                        <p class="mt-2 text-base font-bold text-pink-600">결하다</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 우리의 고객 (Target Audience) -->
+        <section id="target" class="py-20">
+            <h2 class="section-title">바로 당신을 위한 서비스입니다</h2>
+            <p class="section-subtitle">데이팅 앱의 가벼움과 결정사의 무거움 사이에서 대안을 찾고 있다면.</p>
+            <div class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">이런 분들을 찾습니다</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start"><i data-lucide="smartphone" class="w-6 h-6 mr-3 text-pink-500 mt-1 flex-shrink-0"></i><span>앱으로 문제를 해결하는 것이 익숙한 <span class="font-bold">디지털 네이티브</span></span></li>
+                            <li class="flex items-start"><i data-lucide="scale" class="w-6 h-6 mr-3 text-pink-500 mt-1 flex-shrink-0"></i><span>서비스의 가치를 먼저 따져보는 <span class="font-bold">합리적인 소비자</span></span></li>
+                            <li class="flex items-start"><i data-lucide="brain-circuit" class="w-6 h-6 mr-3 text-pink-500 mt-1 flex-shrink-0"></i><span>스펙을 넘어 <span class="font-bold">내면의 '결'이 맞는 사람</span>을 만나고 싶은 분</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-100 p-8 rounded-lg">
+                        <h4 class="font-bold text-lg mb-4 text-gray-800">이런 점에 지치셨나요? (Pain Points)</h4>
+                        <ul class="space-y-3 list-inside text-gray-600">
+                            <li><span class="font-bold text-red-500">높고 불투명한</span> 가입비</li>
+                            <li>상담을 위한 <span class="font-bold text-red-500">오프라인 방문</span>의 번거로움</li>
+                            <li><span class="font-bold text-red-500">스펙만 나열</span>하는 피상적인 만남</li>
+                            <li>매니저의 <span class="font-bold text-red-500">주관적인 판단</span>에 대한 불신</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 우리의 해결책 (Value Proposition) -->
+        <section id="solution" class="py-20 bg-gray-800 text-white rounded-2xl">
+            <h2 class="section-title text-white">결하다의 3가지 핵심 솔루션</h2>
+            <p class="section-subtitle text-gray-300">기술로 결혼 시장의 모든 문제를 해결합니다.</p>
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-gray-700 p-8 rounded-xl text-center">
+                    <i data-lucide="bot" class="w-16 h-16 mx-auto text-pink-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-white">AI 가치관 매칭</h3>
+                    <p class="text-gray-300">단순 스펙 비교는 끝. 대화 방식, 소통 스타일, 라이프스타일 등 결혼 생활의 만족도를 좌우하는 100여 가지의 내면 가치를 분석하여 최적의 상대를 찾아냅니다.</p>
+                </div>
+                <div class="bg-gray-700 p-8 rounded-xl text-center">
+                    <i data-lucide="pie-chart" class="w-16 h-16 mx-auto text-pink-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-white">투명한 분할 결제</h3>
+                    <p class="text-gray-300">수백만 원의 선결제 부담을 없앴습니다. 가입과 프로필 분석은 무료로, 매칭이 성사되었을 때만 합리적인 비용을 지불하는 투명한 시스템을 경험하세요.</p>
+                </div>
+                <div class="bg-gray-700 p-8 rounded-xl text-center">
+                    <i data-lucide="layout-template" class="w-16 h-16 mx-auto text-pink-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-white">100% 모바일 경험</h3>
+                    <p class="text-gray-300">가입부터 프로필 등록, 가치관 분석, 매칭, 약속 조율까지. 모든 과정이 앱 안에서 간편하게 이루어집니다. 당신의 소중한 시간을 아껴드립니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 핵심 메시지 -->
+        <section id="message" class="py-20">
+            <h2 class="section-title">우리가 당신에게 하는 약속</h2>
+            <p class="section-subtitle">결하다는 이렇게 말합니다.</p>
+            <div class="space-y-8 max-w-3xl mx-auto">
+                <blockquote class="bg-white border-l-4 border-pink-500 text-gray-800 p-6 rounded-r-lg shadow-lg">
+                    <p class="text-xl md:text-2xl font-bold mb-2">"결정사, 이제 앱으로 만나보세요."</p>
+                    <footer class="text-gray-500">기술로 비용은 낮추고, 만족도는 높였습니다.</footer>
+                </blockquote>
+                <blockquote class="bg-white border-l-4 border-pink-500 text-gray-800 p-6 rounded-r-lg shadow-lg">
+                    <p class="text-xl md:text-2xl font-bold mb-2">"스펙 좋은 사람 말고요, '대화가 통하는 사람' 만나고 싶지 않으세요?"</p>
+                    <footer class="text-gray-500">우리는 스펙을 넘어 당신의 내면을 봅니다.</footer>
+                </blockquote>
+                <blockquote class="bg-white border-l-4 border-pink-500 text-gray-800 p-6 rounded-r-lg shadow-lg">
+                    <p class="text-xl md:text-2xl font-bold mb-2">"아직도 매니저에게 의존하세요?"</p>
+                    <footer class="text-gray-500">'결하다'의 AI는 24시간, 당신만을 위한 커플 매니저입니다.</footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="py-20 text-center bg-pink-500 rounded-2xl text-white">
+             <h2 class="text-3xl md:text-4xl font-bold">이제, 당신의 진짜 인연을 찾을 시간</h2>
+             <p class="mt-4 text-lg text-pink-100 max-w-2xl mx-auto">지금 바로 '결하다'에서 당신의 가치관을 분석하고, 스펙을 넘어선 진짜 파트너를 만나보세요.</p>
+             <div class="mt-8">
+                <a href="#" class="bg-white text-pink-600 font-bold text-lg px-8 py-4 rounded-full hover:bg-pink-100 transition-transform hover:scale-105 inline-block">
+                    무료로 가치관 분석 시작하기
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center p-8 mt-20">
+        <p class="font-bold text-lg">결하다(Gyeolhada)</p>
+        <p class="text-sm text-gray-400 mt-2">&copy; 2025 Gyeolhada Project. All rights reserved.</p>
+        <p class="text-xs text-gray-500 mt-1">본 문서는 마케팅 전략 기획을 위한 내부 자료입니다.</p>
+    </footer>
+
+    <script>
+        // Lucide Icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when a link is clicked
+        const navLinks = document.querySelectorAll('#mobile-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
